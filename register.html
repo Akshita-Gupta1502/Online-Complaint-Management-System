@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="Login">
+
+    <div id="welcome">
+        <h1>Join Us Today!</h1>
+        <p>Create your account to start managing complaints efficiently.</p>
+    </div>
+
+    <div id="signIn">
+        <h2>Create Account</h2>
+        <p class="subtitle">Fill in your details to get started</p>
+
+        <!-- IMPORTANT CHANGE: no action, handled by JS -->
+        <form id="signupForm" method="post" onsubmit="event.preventDefault(); submitForm();">
+
+            <div class="formRow">
+                <label>Full Name :</label>
+                <input type="text" name="fullname" id="fullname" class="Username" required>
+            </div>
+
+            <div class="formRow">
+                <label>Email :</label>
+                <input type="email" name="email" class="Username" required>
+            </div>
+
+            <div class="formRow">
+                <label>Username :</label>
+                <input type="text" name="username" id="username"
+                       class="Username" onblur="checkUsername()" required>
+            </div>
+
+            <div class="formRow">
+                <label>Password :</label>
+                <input type="password" name="password" id="password" class="Username" required>
+            </div>
+
+            <div class="formRow">
+                <label>Confirm Password :</label>
+                <input type="password" id="confirmPassword" class="Username" required>
+            </div>
+
+            <button type="submit" class="signInButton">Create Account</button>
+        </form>
+
+        <p class="loginText">
+            Already have an account?
+            <a href="index.html">Sign In Here</a>
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

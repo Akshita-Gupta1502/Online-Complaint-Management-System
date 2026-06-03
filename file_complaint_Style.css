@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2f7, #f9fbfd);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* MAIN CARD */
+.container {
+    width: 520px;                 /* wider card */
+    background: #ffffff;
+    padding: 30px 35px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* TITLE */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* LABELS */
+label {
+    font-weight: 600;
+    display: block;
+    margin-top: 16px;
+    color: #444;
+}
+
+/* INPUTS */
+select,
+textarea,
+input[type="text"],
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* TEXTAREA BIGGER */
+textarea {
+    resize: none;
+    min-height: 150px;   /* 👈 increased height */
+    line-height: 1.5;
+}
+
+/* WORD COUNT */
+.word-count {
+    font-size: 13px;
+    margin-top: 6px;
+    text-align: right;
+    color: #666;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 12px;
+    background: #4a90e2;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #357bd8;
+}
+
+/* SUCCESS & ERROR */
+.success {
+    background: #d4edda;
+    color: #155724;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* BACK LINK */
+.back {
+    display: block;
+    text-align: center;
+    margin-top: 18px;
+    color: #4a90e2;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .container {
+        width: 92%;
+        padding: 25px;
+    }
+}

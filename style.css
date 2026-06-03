@@ -1,0 +1,220 @@
+/* =======================
+   GLOBAL RESET
+======================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =======================
+   BODY BACKGROUND
+======================= */
+body {
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(10, 15, 35, 0.75), rgba(10, 15, 35, 0.75)),
+        url("images.jfif");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =======================
+   MAIN CONTAINER
+======================= */
+#Login {
+    width: 900px;
+    max-width: 95%;
+    max-height: 90vh;
+
+    display: flex;
+
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-radius: 20px;
+    overflow: hidden;
+
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
+}
+
+/* =======================
+   LEFT – WELCOME PANEL
+======================= */
+#welcome {
+    flex: 1;
+    padding: 50px;
+
+    background: linear-gradient(180deg, #0e2a36, #01104c);
+    color: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Project Name */
+#welcome::before {
+    content: "Online Complaint Management System";
+    font-size: 13px;
+    letter-spacing: 1.3px;
+    color: #9bdcff;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+#welcome h1 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+#welcome p {
+    font-size: 16px;
+    color: #d6e4ff;
+    line-height: 1.7;
+}
+
+/* =======================
+   RIGHT – FORM PANEL
+======================= */
+#signIn {
+    flex: 1;
+    padding: 45px 40px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    overflow-y: auto; /* 🔑 THIS FIXES SIGNUP PAGE */
+}
+
+/* Smooth scrollbar */
+#signIn::-webkit-scrollbar {
+    width: 6px;
+}
+
+#signIn::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 6px;
+}
+
+/* =======================
+   HEADINGS
+======================= */
+#signIn h2 {
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #c9dcff;
+    margin-bottom: 28px;
+}
+
+/* =======================
+   FORM FIELDS
+======================= */
+.formRow {
+    margin-bottom: 16px;
+}
+
+.formRow label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #dbe9ff;
+}
+
+.Username {
+    width: 100%;
+    padding: 11px 14px;
+
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+
+    outline: none;
+}
+
+.Username::placeholder {
+    color: #cfdcff;
+}
+
+.Username:focus {
+    border-color: #6cb7ff;
+    background: rgba(255, 255, 255, 0.22);
+}
+
+/* =======================
+   BUTTON
+======================= */
+.signInButton {
+    width: 100%;
+    padding: 13px;
+    margin-top: 12px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #4fa3ff, #6cb7ff);
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.signInButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* =======================
+   FOOTER TEXT
+======================= */
+.loginText {
+    margin-top: 22px;
+    font-size: 14px;
+    color: #dbe9ff;
+    text-align: center;
+}
+
+.loginText a {
+    color: #6cb7ff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.loginText a:hover {
+    text-decoration: underline;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 768px) {
+    #Login {
+        flex-direction: column;
+        max-height: none;
+    }
+
+    #welcome {
+        text-align: center;
+        padding: 40px;
+    }
+
+    #signIn {
+        padding: 35px 30px;
+        max-height: none;
+    }
+}

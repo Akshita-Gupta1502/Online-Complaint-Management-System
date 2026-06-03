@@ -1,0 +1,283 @@
+/* ===== RESET & BASE ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+    background: linear-gradient(135deg, #eef2f7, #e6ebf2);
+    color: #2c2c2c;
+}
+
+/* ===== PAGE HEADER ===== */
+.page-header {
+    padding: 45px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #033576, #0885af);
+    color: #fff;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.page-header p {
+    margin-top: 8px;
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+/* ===== SECTION TITLE (STATUS) ===== */
+.section-title {
+    width: calc(100% - 60px);
+    margin: 45px auto 18px;
+    padding-left: 14px;
+    font-size: 20px;
+    font-weight: 600;
+    border-left: 5px solid;
+}
+
+.section-title.pending { border-color: #f39c12; }
+.section-title.progress { border-color: #3498db; }
+.section-title.resolved { border-color: #2ecc71; }
+.section-title.rejected { border-color: #e74c3c; }
+
+/* ===== TABLE ===== */
+table {
+    width: calc(100% - 60px);
+    margin: 0 auto 30px;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+}
+
+/* ===== TABLE HEADER ===== */
+thead {
+    background: #f7f9fc;
+}
+
+th {
+    padding: 15px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #6b7280;
+    text-align: left;
+}
+
+/* ===== TABLE ROWS ===== */
+td {
+    padding: 15px;
+    font-size: 14px;
+    border-bottom: 1px solid #eef1f5;
+    vertical-align: middle;
+}
+
+tbody tr {
+    transition: background 0.25s ease, transform 0.2s ease;
+}
+
+tbody tr:hover {
+    background: #f5f9ff;
+    transform: translateY(-1px);
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ===== STATUS BASED ROW TINT ===== */
+tr[data-status="Pending"] {
+    border-left: 4px solid #f39c12;
+}
+
+tr[data-status="In Progress"] {
+    border-left: 4px solid #3498db;
+}
+
+tr[data-status="Resolved"] {
+    border-left: 4px solid #2ecc71;
+}
+
+tr[data-status="Rejected"] {
+    border-left: 4px solid #e74c3c;
+}
+
+/* ===== DEPARTMENT ===== */
+.dept {
+    display: inline-block;
+    background: #eef3ff;
+    padding: 6px 12px;
+    border-radius: 14px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #2f80ed;
+}
+
+/* ===== DESCRIPTION ===== */
+.desc {
+    max-width: 240px;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* ===== IMAGE ===== */
+.complaint-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.complaint-img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.no-image {
+    font-size: 13px;
+    color: #aaa;
+}
+
+/* ===== STATUS BADGES ===== */
+.status {
+    display: inline-block;
+    padding: 6px 14px;
+    font-size: 12px;
+    border-radius: 20px;
+    color: #fff;
+    font-weight: 500;
+}
+
+.pending {
+    background: linear-gradient(135deg, #f39c12, #f5b041);
+}
+
+.progress {
+    background: linear-gradient(135deg, #3498db, #5dade2);
+}
+
+.resolved {
+    background: linear-gradient(135deg, #2ecc71, #58d68d);
+}
+
+.rejected {
+    background: linear-gradient(135deg, #e74c3c, #ec7063);
+}
+
+/* ===== STAFF FEEDBACK ===== */
+.feedback {
+    background: #f4f6f9;
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-size: 13px;
+    color: #444;
+    max-width: 240px;
+    line-height: 1.4;
+    border-left: 4px solid #3498db;
+}
+
+/* ===== EMPTY STATE ===== */
+.empty {
+    width: calc(100% - 60px);
+    margin: 30px auto;
+    background: #fff;
+    padding: 50px;
+    text-align: center;
+    border-radius: 16px;
+    box-shadow: 0 14px 35px rgba(0,0,0,0.08);
+    font-size: 15px;
+    color: #6b7280;
+}
+
+/* ===== BACK BUTTON ===== */
+.back {
+    text-align: center;
+    margin: 45px 0;
+}
+
+.back a {
+    text-decoration: none;
+    background: linear-gradient(135deg, #033475, #0485b0);
+    color: white;
+    padding: 12px 26px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.back a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(47,128,237,0.4);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+
+    table {
+        width: calc(100% - 30px);
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .complaint-img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .section-title {
+        width: calc(100% - 30px);
+    }
+}
+
+/* chat style */
+.chat-btn {
+    background: #2f80ed;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.chat-btn:hover {
+    opacity: 0.9;
+}
+
+/* Image modal */
+.img-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal-img {
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 10px;
+}
+
+.img-modal .close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
